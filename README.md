@@ -9,8 +9,8 @@ I'm a Computer Science student passionate about building scalable web applicatio
 - 🎓 B.Tech CSE Student at GNIOT (2028)
 - 🌱 Learning Full-Stack Development and DSA
 - 💻 Tech Stack: React, Node.js, Express.js, PostgreSQL
-- 📫 Email: your-email@example.com
-- 🔗 LinkedIn: your-linkedin-profile
+- 📫 Email: yanujsingh925952@gmail.com 
+- 🔗 LinkedIn: https://www.linkedin.com/in/yanuj-singh-033b5133b?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 ## 🛠 Tech Stack
 
